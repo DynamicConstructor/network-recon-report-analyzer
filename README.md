@@ -1,5 +1,16 @@
 # Network Reconnaissance Report Analyzer
 
+### Employer-review enhancement: offline inventory changes
+
+`diff_inventory.py` compares previously collected authorized Nmap XML snapshots without transmitting packets, scanning hosts, or claiming to verify exploitable vulnerabilities.
+
+```bash
+python diff_inventory.py samples/authorized_lab.xml samples/authorized_lab.xml
+python -m unittest discover -s tests -v
+```
+
+**Walkthrough and evidence checklist:** [Employer demonstration](docs/EMPLOYER-DEMO.md). This is an educational demonstration, not a production deployment; manually reproduce the outcomes before claiming independent implementation.
+
 **Start here:** [Technical case study](docs/CASE-STUDY.md) · [Cloud verification](docs/VALIDATION.md) · [Reproducible demonstration](docs/DEMO-EVIDENCE.md)
 
 **Type:** Offline analysis of synthetic Nmap XML. No scanning is performed by this code.
